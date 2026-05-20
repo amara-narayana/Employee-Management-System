@@ -1,0 +1,23 @@
+<aside class="sidebar" [class.collapsed]="!isExpanded">
+  <div class="sidebar-header">
+    <button class="toggle-btn" (click)="toggleSidebar()">
+      <i class="fas fa-bars"></i>
+    </button>
+    <span class="sidebar-title" *ngIf="isExpanded">Menu</span>
+  </div>
+
+  <nav class="sidebar-nav">
+    <ul>
+      <li *ngFor="let item of menuItems">
+        <a [routerLink]="item.route" routerLinkActive="active">
+          <i [class]="item.icon"></i>
+          <span class="menu-label" *ngIf="isExpanded">{{ item.label }}</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <div class="sidebar-footer" *ngIf="isExpanded">
+    <p>&copy; 2024 EMS</p>
+  </div>
+</aside>
