@@ -1,0 +1,25 @@
+```
+# Dependencies
+node_modules/
+target/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+```
